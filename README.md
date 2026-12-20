@@ -5,7 +5,7 @@
 > [!IMPORTANT]
 > **How is chromatin architecture linked to gene regulation?**
 
-![A stylised Hi-C contact map](assets/chromatin-banner.svg)
+![Illustration of colourful chromatin loops beside a Hi-C contact map](assets/folding-to-contacts.svg)
 
 <p align="center">
   <a href="#research"><img src="assets/nav-research.svg" width="112" height="32" alt="Research"></a>
