@@ -27,5 +27,10 @@ At KAUST, in the Fischle lab, I study the role of linker histones in human neura
 - **Gridina, Popov et al. (2023).** [Chromatin conformation capture with S1 nuclease](https://doi.org/10.1186/s13072-023-00524-4). *Epigenetics & Chromatin*.
 - **Stepanchuk, Popov et al. (2025).** [Biop-C enables genome-wide detection of balanced and unbalanced rearrangements in preimplantation human embryos](https://www.researchsquare.com/article/rs-8269410/v1). *Research Square preprint*.
 
-**Tools:** Python · R · Scanpy · cooler/cooltools · DESeq2 · PyTorch · SLURM  
+## Methods & Tools
+
+- **3D genomics & transcriptomics:** cooler/cooltools · Juicer · Scanpy · SCENIC+ · DESeq2
+- **Programming & machine learning:** Python · R · PyTorch
+- **High-performance computing:** SLURM · PBS
+
 **Training:** MSc in Biotechnology, Skoltech · BSc in Biology, Novosibirsk State University
