@@ -2,7 +2,9 @@
 
 **Computational genomics · 3D genome organisation · neurodevelopment**
 
-![How is chromatin architecture linked to gene regulation? Two illustrative time points show changes in enhancer–promoter proximity and RNA output.](https://raw.githubusercontent.com/Asirix1/Asirix1/7658ec1d7938d1f21c9c1e7b700a1be5fb61f5c1/assets/genome-folding-dynamics.svg)
+### How is chromatin architecture linked to gene regulation?
+
+![A painterly illustration of folding chromatin and a glowing strand of RNA](https://raw.githubusercontent.com/Asirix1/Asirix1/5eb181b330ab3c3939fe8da355c842bf6df4ccb8/assets/chromatin-illustration.png)
 
 <p align="center">
   <a href="#research"><img src="assets/nav-research.svg" width="112" height="32" alt="Research"></a>
