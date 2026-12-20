@@ -40,8 +40,6 @@
 
 **[tryANGLE](https://github.com/Asirix1/tryANGLE)** detects candidate chromosomal translocations in Hi-C contact maps.
 
-<sub>Illustrations are conceptual sketches, not experimental data.</sub>
-
 ## Selected publications
 
 - **Nurislamov, Popov, Semicheva et al. (2026).** [CTCF gradually acquires novel function modalities during bilaterian evolution](https://doi.org/10.64898/2026.10.19.760054). *bioRxiv preprint*, equal contribution.
