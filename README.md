@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Computational genomics · 3D genome organisation · neurodevelopment</strong></p>
 
-<p align="center">I use contact maps and gene expression data to study what genome folding means for a developing cell. One question connects my projects:</p>
+<p align="center">I bring together 3D genomics, epigenomics and transcriptomics to ask:</p>
 
 <h2 align="center">How is chromatin architecture linked to gene regulation?</h2>
 
