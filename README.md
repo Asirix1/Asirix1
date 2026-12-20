@@ -10,8 +10,7 @@
   <a href="#methods--tools">Methods &amp; tools</a>
 </p>
 
-> **How is chromatin architecture linked to gene regulation?**  
-> I like questions that send me back and forth between a contact map and a gene expression plot. Here are three I keep coming back to.
+> **How is chromatin architecture linked to gene regulation?**
 
 ## Research
 
