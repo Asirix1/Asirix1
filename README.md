@@ -1,4 +1,10 @@
-<h1 align="center"><img src="assets/chromatin-banner.svg" width="900" alt="Hi, I’m Andrey Popov. Computational genomics, 3D genome organisation and neurodevelopment. How is chromatin architecture linked to gene regulation?"></h1>
+# Hi, I’m Andrey Popov 👋
+
+**Computational genomics · 3D genome organisation · neurodevelopment**
+
+## How is chromatin architecture linked to gene regulation?
+
+![A stylised Hi-C contact map](assets/chromatin-banner.svg)
 
 <p align="center">
   <a href="#research"><img src="assets/nav-research.svg" width="112" height="32" alt="Research"></a>
