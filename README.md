@@ -4,8 +4,6 @@
 
 ![How is chromatin architecture linked to gene regulation? Chromatin looping can bring a distant enhancer near a promoter and influence transcription.](assets/architecture-to-gene-regulation.svg)
 
-**How is chromatin architecture linked to gene regulation?**
-
 <p align="center">
   <a href="#research"><img src="assets/nav-research.svg" width="112" height="32" alt="Research"></a>
   &nbsp;
