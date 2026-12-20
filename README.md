@@ -4,13 +4,13 @@
 
 <p align="center"><strong>Computational genomics · 3D genome organisation · neurodevelopment</strong></p>
 
+<h2 align="center">How is chromatin architecture linked to gene regulation?</h2>
+
 <p align="center">
   <a href="#research">Research</a> ·
   <a href="#selected-publications">Publications</a> ·
   <a href="#methods--tools">Methods &amp; tools</a>
 </p>
-
-> **How is chromatin architecture linked to gene regulation?**
 
 ## Research
 
