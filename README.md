@@ -16,7 +16,7 @@
 
 ## Research
 
-I start with how chromatin folds, then ask how gene regulation shapes cell identity. Genome rearrangements offer another way into the same question: they can change which regions come into contact, leaving a signal we can look for in a contact map.
+Genome folding brings some regulatory elements close to the genes they control. I study how these contacts relate to gene expression and how changes in gene expression help cells acquire distinct identities. I also use contact maps to detect DNA rearrangements: when a segment moves, its pattern of contacts can change.
 
 ### 🧬 01 · How does chromatin fold, and how is its folding linked to epigenetic regulation and transcription?
 
