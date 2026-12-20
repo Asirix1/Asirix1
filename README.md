@@ -9,9 +9,11 @@
 <h2 align="center">How is chromatin architecture linked to gene regulation?</h2>
 
 <p align="center">
-  <a href="#research">Research</a> ·
-  <a href="#selected-publications">Publications</a> ·
-  <a href="#methods--tools">Methods &amp; tools</a>
+  <a href="#research"><img src="assets/nav-research.svg" width="112" height="32" alt="Research"></a>
+  &nbsp;
+  <a href="#selected-publications"><img src="assets/nav-papers.svg" width="135" height="32" alt="Publications"></a>
+  &nbsp;
+  <a href="#methods--tools"><img src="assets/nav-tools.svg" width="162" height="32" alt="Methods and tools"></a>
 </p>
 
 ## Research
@@ -54,6 +56,6 @@
 - **Programming & machine learning:** Python · R · PyTorch
 - **High-performance computing:** SLURM · PBS
 
----
+<p align="center"><img src="assets/training-divider.svg" width="900" alt=""></p>
 
-**Training:** MSc in Biotechnology, Skoltech · BSc in Biology, Novosibirsk State University
+<p align="center"><strong>Training</strong><br>MSc in Biotechnology, Skoltech · BSc in Biology, Novosibirsk State University</p>
