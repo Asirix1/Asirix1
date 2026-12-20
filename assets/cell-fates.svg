@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 204" role="img" aria-labelledby="title desc">
+<title id="title">One genome, many fates</title><desc id="desc">A progenitor branches into three generic cell states. Schematic; not experimental data.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#0e2b36"/><stop offset="1" stop-color="#145549"/></linearGradient></defs>
+<rect width="900" height="204" rx="22" fill="url(#bg)"/>
+<rect x="20" y="20" width="860" height="164" rx="14" fill="none" stroke="#b8f7d8" stroke-opacity=".27"/>
+<g font-family="system-ui, sans-serif"><text x="46" y="64" fill="#b8f7d8" font-size="15" font-weight="700" letter-spacing="3">02 / DEVELOPMENT</text>
+<text x="43" y="113" fill="#fffaff" font-size="36" font-weight="750">One genome, many fates</text>
+<text x="46" y="146" fill="#e9e3f4" font-size="15">Gene regulation · development · cell identity</text>
+<path d="M499 105H616M616 105C697 105 710 57 792 57M616 105H792M616 105C697 105 710 153 792 153" fill="none" stroke="#a9f7d6" stroke-width="3"/>
+<circle cx="499" cy="105" r="16" fill="#1a5e59" stroke="#a9f7d6" stroke-width="2"/>
+<circle cx="616" cy="105" r="5" fill="#e2ffec"/>
+<g font-size="13" fill="#dbffed"><text x="462" y="145">Progenitor</text><text x="815" y="62">State A</text><text x="815" y="110">State B</text><text x="815" y="158">State C</text></g>
+<circle cx="794" cy="57" r="11" fill="#bdf7b0"/><circle cx="794" cy="105" r="11" fill="#77e8da"/><circle cx="794" cy="153" r="11" fill="#ffbeab"/></g></svg>
