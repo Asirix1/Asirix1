@@ -1,23 +1,35 @@
-# Andrey Popov
+<h1 align="center">Andrey Popov</h1>
 
-**Computational genomics · 3D genome organisation · neurodevelopment**
+<p align="center"><strong>Computational genomics · 3D genome organisation · neurodevelopment</strong></p>
 
-How does the way DNA folds influence which genes a cell uses as it develops? I use chromatin contact maps, epigenomic profiles and single-cell transcriptomics to study that question, and build tools to detect structural variation.
+<p align="center">
+  <a href="#research">Research</a> ·
+  <a href="#selected-publications">Publications</a> ·
+  <a href="#methods--tools">Methods &amp; tools</a>
+</p>
 
-[Current research](#current-research) · [Selected projects](#selected-projects) · [Publications](#selected-publications)
+> **How does the way DNA folds influence which genes a cell uses as it develops?**  
+> I study that question using chromatin contact maps, epigenomic profiles and single-cell transcriptomics.
 
-## Current research
+## Research
 
-At KAUST, in the Fischle lab, I study the role of linker histones in human neural development.
+### 01 · How genomes fold
 
-## Selected projects
+**CTCF evolution and loop extrusion.** I combined comparative Hi-C, CTCF motif orientation and human-cell complementation data to trace how CTCF acquired its role in anchoring chromatin loops. [bioRxiv preprint](https://doi.org/10.64898/2026.10.19.760054)
 
-| Project | What I worked on |
-| --- | --- |
-| **CTCF evolution and loop extrusion** | For my NSU and Skoltech theses, I combined comparative Hi-C, CTCF motif orientation and human-cell complementation data to study how CTCF acquired its role in chromatin loop anchoring. [bioRxiv preprint](https://doi.org/10.64898/2026.10.19.760054) |
-| **3D genomics of lampbrush chromosomes** | Integrated single-nucleus Hi-C and complementary omics to study how active transcription shapes chromosome folding in oocytes. [Nucleic Acids Research](https://academic.oup.com/nar/article/54/7/gkag316/8653609) |
-| **Structural variant detection** | At AIRI, I led the application of a DNA language model to sequencing normalisation for copy-number analysis ([GENOTECTOR](https://github.com/Asirix1/GENOTECTOR)). [tryANGLE](https://github.com/Asirix1/tryANGLE) detects candidate chromosomal translocations in Hi-C contact maps. |
-| **Methods and maps for chromatin profiling** | Analysed S1 nuclease Hi-C in human cells and processed Hi-C, ChIP-seq and RNA-seq for an insect cell-line epigenomic atlas. [S1 Hi-C study](https://doi.org/10.1186/s13072-023-00524-4) · [Atlas paper](https://www.nature.com/articles/s41597-025-05721-2) |
+**Lampbrush chromosomes.** I integrated single-nucleus Hi-C with complementary omics data to study how active transcription shapes chromosome folding in oocytes. [Nucleic Acids Research](https://academic.oup.com/nar/article/54/7/gkag316/8653609)
+
+### 02 · How chromatin relates to cell identity
+
+**Current work at KAUST.** In the Fischle lab, I study the role of linker histones in human neural development.
+
+**Chromatin profiling.** I analysed S1 nuclease Hi-C in human cells and processed Hi-C, ChIP-seq and RNA-seq for an insect cell-line epigenomic atlas. [S1 Hi-C study](https://doi.org/10.1186/s13072-023-00524-4) · [Atlas paper](https://www.nature.com/articles/s41597-025-05721-2)
+
+### 03 · How to detect structural variation
+
+**[GENOTECTOR](https://github.com/Asirix1/GENOTECTOR)** applies a DNA language model to sequencing normalisation for copy-number analysis. I led this work at AIRI.
+
+**[tryANGLE](https://github.com/Asirix1/tryANGLE)** detects candidate chromosomal translocations in Hi-C contact maps.
 
 ## Selected publications
 
@@ -32,5 +44,7 @@ At KAUST, in the Fischle lab, I study the role of linker histones in human neura
 - **3D genomics & transcriptomics:** cooler/cooltools · Juicer · Scanpy · SCENIC+ · DESeq2
 - **Programming & machine learning:** Python · R · PyTorch
 - **High-performance computing:** SLURM · PBS
+
+---
 
 **Training:** MSc in Biotechnology, Skoltech · BSc in Biology, Novosibirsk State University
