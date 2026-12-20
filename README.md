@@ -2,7 +2,8 @@
 
 **Computational genomics · 3D genome organisation · neurodevelopment**
 
-## How is chromatin architecture linked to gene regulation?
+> [!IMPORTANT]
+> **How is chromatin architecture linked to gene regulation?**
 
 ![A stylised Hi-C contact map](assets/chromatin-banner.svg)
 
