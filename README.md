@@ -1,4 +1,6 @@
-<h1 align="center">Andrey Popov</h1>
+<p align="center"><img src="assets/chromatin-banner.svg" alt="Chromatin in 3D. Illustrative contact map." width="900"></p>
+
+<h1 align="center">Hi, I’m Andrey Popov 👋</h1>
 
 <p align="center"><strong>Computational genomics · 3D genome organisation · neurodevelopment</strong></p>
 
@@ -9,23 +11,23 @@
 </p>
 
 > **How is chromatin architecture linked to gene regulation?**  
-> I use chromatin contact maps, epigenomic profiles and transcriptomic data to explore this question from three angles.
+> I like questions that send me back and forth between a contact map and a gene expression plot. Here are three I keep coming back to.
 
 ## Research
 
-### 01 · How does chromatin fold, and how is its folding linked to epigenetic regulation and transcription?
+### 🧬 01 · How does chromatin fold, and how is its folding linked to epigenetic regulation and transcription?
 
 **CTCF evolution and loop extrusion.** I combined comparative Hi-C, CTCF motif orientation and human-cell complementation data to trace how CTCF acquired its role in anchoring chromatin loops. [bioRxiv preprint](https://doi.org/10.64898/2026.10.19.760054)
 
 **Lampbrush chromosomes.** I integrated single-nucleus Hi-C with complementary omics data to study how active transcription shapes chromosome folding in oocytes. [Nucleic Acids Research](https://academic.oup.com/nar/article/54/7/gkag316/8653609)
 
-### 02 · How does gene regulation shape cell identity during development?
+### 🌱 02 · How does gene regulation shape cell identity during development?
 
 **Current work at KAUST.** In the Fischle lab, I study the role of linker histones in human neural development.
 
 **Chromatin profiling.** I analysed S1 nuclease Hi-C in human cells and processed Hi-C, ChIP-seq and RNA-seq for an insect cell-line epigenomic atlas. [S1 Hi-C study](https://doi.org/10.1186/s13072-023-00524-4) · [Atlas paper](https://www.nature.com/articles/s41597-025-05721-2)
 
-### 03 · How do structural variants reshape the genome, and how can we detect them in chromatin contact maps?
+### 🔎 03 · How do structural variants reshape the genome, and how can we detect them in chromatin contact maps?
 
 **[GENOTECTOR](https://github.com/Asirix1/GENOTECTOR)** applies a DNA language model to sequencing normalisation for copy-number analysis. I led this work at AIRI.
 
