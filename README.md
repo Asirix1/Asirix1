@@ -2,7 +2,7 @@
 
 **Computational genomics · 3D genome organisation · neurodevelopment**
 
-![How is chromatin architecture linked to gene regulation? Chromatin looping can bring a distant enhancer near a promoter and influence transcription.](assets/architecture-to-gene-regulation.svg)
+![How is chromatin architecture linked to gene regulation? Two illustrative time points show changes in enhancer–promoter proximity and RNA output.](https://raw.githubusercontent.com/Asirix1/Asirix1/7658ec1d7938d1f21c9c1e7b700a1be5fb61f5c1/assets/genome-folding-dynamics.svg)
 
 <p align="center">
   <a href="#research"><img src="assets/nav-research.svg" width="112" height="32" alt="Research"></a>
