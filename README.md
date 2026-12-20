@@ -16,8 +16,6 @@
 
 ## Research
 
-Genome folding brings some regulatory elements close to the genes they control. I study how these contacts relate to gene expression and how changes in gene expression help cells acquire distinct identities. I also use contact maps to detect DNA rearrangements: when a segment moves, its pattern of contacts can change.
-
 ### 🧬 01 · How does chromatin fold, and how is its folding linked to epigenetic regulation and transcription?
 
 <img src="assets/folding.svg" alt="Schematic of chromatin loops at convergent CTCF sites" width="900">
