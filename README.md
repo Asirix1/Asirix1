@@ -4,6 +4,8 @@
 
 <p align="center"><strong>Computational genomics · 3D genome organisation · neurodevelopment</strong></p>
 
+<p align="center">I use contact maps and gene expression data to study what genome folding means for a developing cell. One question connects my projects:</p>
+
 <h2 align="center">How is chromatin architecture linked to gene regulation?</h2>
 
 <p align="center">
@@ -13,6 +15,8 @@
 </p>
 
 ## Research
+
+I start with how chromatin folds, then ask how gene regulation shapes cell identity. Genome rearrangements offer another way into the same question: they can change which regions come into contact, leaving a signal we can look for in a contact map.
 
 ### 🧬 01 · How does chromatin fold, and how is its folding linked to epigenetic regulation and transcription?
 
