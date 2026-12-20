@@ -1,12 +1,4 @@
-<p align="center"><img src="assets/chromatin-banner.svg" alt="Chromatin in 3D. Illustrative contact map." width="900"></p>
-
-<h1 align="center">Hi, I’m Andrey Popov 👋</h1>
-
-<p align="center"><strong>Computational genomics · 3D genome organisation · neurodevelopment</strong></p>
-
-<p align="center">I bring together 3D genomics, epigenomics and transcriptomics to ask:</p>
-
-<h2 align="center">How is chromatin architecture linked to gene regulation?</h2>
+<h1 align="center"><img src="assets/chromatin-banner.svg" width="900" alt="Hi, I’m Andrey Popov. Computational genomics, 3D genome organisation and neurodevelopment. How is chromatin architecture linked to gene regulation?"></h1>
 
 <p align="center">
   <a href="#research"><img src="assets/nav-research.svg" width="112" height="32" alt="Research"></a>
