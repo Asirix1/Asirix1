@@ -8,13 +8,7 @@ How does the way DNA folds influence which genes a cell uses as it develops? I u
 
 ## Current research
 
-### [Linker histone H1X in human neural development](https://github.com/Asirix1/h1x-neurodevelopment)
-
-At KAUST, in the Fischle lab, I study how linker histones behave during human neural development. The project brings together fetal and organoid transcriptomic atlases with RNA-seq from neural organoids to ask where H1X is expressed and which gene programmes differ in an H1X knockout line.
-
-An ongoing analysis found lower expression of many clustered protocadherins at both sampled ages (days 78 and 163). The comparison uses one knockout clone, so it cannot distinguish effects of H1X loss from clone-specific effects.
-
-[Code and processed data](https://github.com/Asirix1/h1x-neurodevelopment) · [Figure-by-figure report](https://github.com/Asirix1/h1x-neurodevelopment/blob/main/docs/REPORT.md)
+At KAUST, in the Fischle lab, I study the role of linker histones in human neural development.
 
 ## Selected projects
 
