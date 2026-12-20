@@ -17,11 +17,15 @@
 
 ### 🧬 01 · How does chromatin fold, and how is its folding linked to epigenetic regulation and transcription?
 
+<img src="assets/folding.svg" alt="Schematic of chromatin loops at convergent CTCF sites" width="900">
+
 **CTCF evolution and loop extrusion.** I combined comparative Hi-C, CTCF motif orientation and human-cell complementation data to trace how CTCF acquired its role in anchoring chromatin loops. [bioRxiv preprint](https://doi.org/10.64898/2026.10.19.760054)
 
 **Lampbrush chromosomes.** I integrated single-nucleus Hi-C with complementary omics data to study how active transcription shapes chromosome folding in oocytes. [Nucleic Acids Research](https://academic.oup.com/nar/article/54/7/gkag316/8653609)
 
 ### 🌱 02 · How does gene regulation shape cell identity during development?
+
+<img src="assets/cell-fates.svg" alt="Schematic of a progenitor branching into three cell states" width="900">
 
 **Current work at KAUST.** In the Fischle lab, I study the role of linker histones in human neural development.
 
@@ -29,9 +33,13 @@
 
 ### 🔎 03 · How do structural variants reshape the genome, and how can we detect them in chromatin contact maps?
 
+<img src="assets/rearrangements.svg" alt="Reference and rearranged contact maps showing an off-diagonal signal" width="900">
+
 **[GENOTECTOR](https://github.com/Asirix1/GENOTECTOR)** applies a DNA language model to sequencing normalisation for copy-number analysis. I led this work at AIRI.
 
 **[tryANGLE](https://github.com/Asirix1/tryANGLE)** detects candidate chromosomal translocations in Hi-C contact maps.
+
+<sub>Illustrations are conceptual sketches, not experimental data.</sub>
 
 ## Selected publications
 
